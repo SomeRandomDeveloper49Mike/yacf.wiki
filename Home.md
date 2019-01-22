@@ -1,3 +1,4 @@
+## OLD WIKI! (incorrect)
 Welcome to the yacf wiki!
 
 YACF config files are simple and complicated at the same time! You can import libraries to config file, witch provide additional information for program witch uses yacf config files and a lot of other things.
